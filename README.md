@@ -52,6 +52,8 @@ Escuela Colombiana de Ingeniería Julio Garavito
 
 ## ⚙️ Tecnologías
 
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+
 * Lenguaje(s): `Java`
 * Herramientas: `BlueJ`, `JUnit`, `Java AWT`, `Swing`
 * Dependencias: `JUnit 4.13.2`, `Hamcrest 1.3` (para pruebas unitarias)
