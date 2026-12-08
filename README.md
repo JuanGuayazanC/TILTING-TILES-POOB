@@ -9,8 +9,8 @@ Simulador de tablero dinámico en el que las fichas se inclinan en distintas dir
 ## 👥 Autores
 
 SANTIAGO ROCHA DURAN y MARIA IRMA DIAZ ROZO  
-- LINA JANETH SANCHEZ FORERO → [lina.sanchez@mail.escuelaing.edu.co](mailto:lina.sanchez@mail.escuelaing.edu.co)  
 - [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
+- LINA JANETH SANCHEZ FORERO → [lina.sanchez@mail.escuelaing.edu.co](mailto:lina.sanchez@mail.escuelaing.edu.co)  
 
 Programación Orientada a Objetos (ISIS POOB - 2 LEC y POOB-201 LAB)  
 Decanatura Ingeniería de Sistemas → Centro de Estudios de Ingeniería de Software  
