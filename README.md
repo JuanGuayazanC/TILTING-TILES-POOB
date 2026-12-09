@@ -91,32 +91,6 @@ javac -encoding utf-8 -d bin src/*.java
 
 ---
 
-## ▶️ Uso
-
-
-```bash
-# Desde la carpeta del proyecto
-javac src/presentation/PuzzleGUI.java
-java src/presentation/PuzzleGUI
-```
-
-> \[!NOTE]
-> El proyecto implementa un rompecabezas interactivo donde el jugador debe **mover las fichas inclinando el tablero** hasta alcanzar la configuración objetivo.
-
-> \[!TIP]
-> Puedes correr el programa desde **IntelliJ IDEA**, **BlueJ** o cualquier IDE compatible con Java sin necesidad de compilar manualmente.
-
-> \[!IMPORTANT]
-> La clase principal para iniciar el juego es `PuzzleGUI`, ubicada en el paquete `presentation`.
-
-> \[!WARNING]
-> Si se eliminan o mueven las clases del paquete `domain`, la lógica de movimiento del tablero podría dejar de funcionar.
-
-> \[!CAUTION]
-> El programa admite tableros de distintos tamaños; asegúrate de no exceder los límites configurados para evitar errores de ejecución.
-
----
-
 ## 🧪 Pruebas
 
 El repositorio no incluye pruebas unitarias.
