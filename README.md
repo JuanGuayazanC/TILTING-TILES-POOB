@@ -18,11 +18,6 @@ Ingeniería de Sistemas e Ingeniería Estadística
 Escuela Colombiana de Ingeniería Julio Garavito  
 2024-2  
 
-
-Ingeniería de Sistemas e Ingeniería Estadística  
-Escuela Colombiana de Ingeniería Julio Garavito  
-2025-  
-
 ---
 
 ## 🧠 Índice
@@ -52,11 +47,11 @@ Escuela Colombiana de Ingeniería Julio Garavito
 
 ## ⚙️ Tecnologías
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 
 * Lenguaje(s): `Java`
-* Herramientas: `BlueJ`, `JUnit`, `Java AWT`, `Swing`
-* Dependencias: `JUnit 4.13.2`, `Hamcrest 1.3` (para pruebas unitarias)
+* Herramientas: `BlueJ`, `Java AWT`, `Swing`
+* Dependencias: solo la biblioteca estándar de Java
 
 ---
 
@@ -65,26 +60,34 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB
+git clone https://github.com/JuanGuayazanC/TILTING-TILES-POOB.git
 ```
 
 ### Requisitos
 
 * Java 8 o superior
-* BlueJ o Eclipse
-* JUnit 4 (para pruebas)
-
-### Instalación
-
-1. Abrir el proyecto en BlueJ o importar como proyecto en Eclipse
-2. Compilar los archivos `.java` en `src/`
-3. Ejecutar desde la clase principal o interfaz si está disponible
+* BlueJ (recomendado)
 
 ---
 
 ## ▶️ Uso
 
-¡Excelente! 🚀 Aquí te preparo la **sección de Uso** para el proyecto **Tilting Tiles** con el mismo estilo que aplicamos en **POOBvsZOMBIES**:
+Abre la carpeta `src/` como proyecto en BlueJ, compila y crea un objeto `Puzzle` desde el banco de objetos:
+
+```java
+Puzzle puzzle = new Puzzle(4, 4);   // alto y ancho del tablero
+puzzle.addTile(1, 1, "red");
+puzzle.tilt('d');                   // inclina el tablero
+```
+
+Para compilar desde la consola:
+
+```bash
+javac -encoding utf-8 -d bin src/*.java
+```
+
+> [!NOTE]
+> El proyecto no tiene una clase con `main`: se usa de forma interactiva desde BlueJ.
 
 ---
 
@@ -116,29 +119,22 @@ java src/presentation/PuzzleGUI
 
 ## 🧪 Pruebas
 
-Ejecuta las pruebas unitarias con JUnit desde consola o IDE:
-
-```bash
-# Si usas JUnit 4
-java -cp ".;lib/junit-4.13.2.jar;lib/hamcrest-core-1.3.jar" org.junit.runner.JUnitCore PuzzleTest
-```
+El repositorio no incluye pruebas unitarias.
 
 ---
 
 ## 📁 Estructura del Proyecto
 
-```bash
-📦 TILTING-TILES-POOB
-├── 📂 src/
-│   ├── 📜 Puzzle.java
-│   ├── 📜 Cell.java
-│   ├── 📜 Tile.java
-│   └── 📜 Main.java
-├── 📂 test/
-│   └── 📜 PuzzleTest.java
-├── 📜 README.md
-├── 📜 .gitignore
-└── 📜 LICENSE
+```
+TILTING-TILES-POOB/
+├── src/
+│   ├── Canvas.java
+│   ├── Puzzle.java
+│   ├── Rectangle.java
+│   ├── Tile.java
+│   └── package.bluej
+├── README.md
+└── LICENSE
 ```
 
 ---
@@ -154,11 +150,11 @@ java -cp ".;lib/junit-4.13.2.jar;lib/hamcrest-core-1.3.jar" org.junit.runner.JUn
 
 ## 📊 Estadísticas del Repositorio
 
-![Lenguaje principal](https://img.shields.io/github/languages/top/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB?style=flat-square)
-![Tamaño del repositorio](https://img.shields.io/github/repo-size/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB?style=flat-square)
-![Stars](https://img.shields.io/github/stars/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB?style=flat-square)
-![Forks](https://img.shields.io/github/forks/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB?style=flat-square)
-![Issues abiertas](https://img.shields.io/github/issues/JuanSebastianGuayazanClavijoECI/TILTING-TILES-POOB?style=flat-square)
+![Lenguaje principal](https://img.shields.io/github/languages/top/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
+![Tamaño del repositorio](https://img.shields.io/github/repo-size/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
+![Stars](https://img.shields.io/github/stars/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
+![Forks](https://img.shields.io/github/forks/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
+![Issues abiertas](https://img.shields.io/github/issues/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
 
 ---
 
