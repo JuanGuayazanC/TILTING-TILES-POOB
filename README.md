@@ -1,139 +1,88 @@
-# 📌 TILTING TILES
+# TILTING TILES
 
-> ⚠️ Estado: ***EN DESARROLLO*** Versión académica
+> ⚠️ Estado: ***FINALIZADO*** Versión académica
 
-Simulador de tablero dinámico en el que las fichas se inclinan en distintas direcciones. El jugador debe reorganizar fichas sobre un tablero inclinándolas en distintas direcciones hasta alcanzar una configuración objetivo. El sistema combina la lógica de movimientos colectivos con la estrategia de planificación, ya que cada inclinación afecta a todas las fichas simultáneamente. Su diseño busca fortalecer habilidades de resolución de problemas, pensamiento lógico y toma de decisiones en un entorno lúdico y dinámico.
+Rompecabezas en Java con BlueJ: un tablero de fichas de colores que se inclina en cuatro direcciones hasta llegar a una configuración final.
 
----
+## El problema
 
-## 👥 Autores
+El proyecto inicial de Programación Orientada a Objetos pedía construir, por ciclos, un rompecabezas sobre el proyecto `shapes`: crear y manipular fichas sobre un tablero, moverlas todas a la vez al inclinarlo y saber cuándo se alcanzó la configuración pedida.
 
-SANTIAGO ROCHA DURAN y MARIA IRMA DIAZ ROZO  
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-- LINA JANETH SANCHEZ FORERO  
+## La propuesta
 
-Programación Orientada a Objetos (POOB - 2 LEC y POOB-201 LAB)  
-Decanatura Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
-Ingeniería de Sistemas e Ingeniería Estadística  
-Escuela Colombiana de Ingeniería Julio Garavito  
-2024-2  
+- **Tablero:** se crea vacío con su alto y ancho, solo con la configuración final o con la inicial y la final. Las configuraciones son matrices de caracteres (`r`, `g`, `b`, `y` y `.` para la casilla vacía).
+- **Fichas:** se agregan, se borran y se mueven de una casilla a otra.
+- **Pegamento y huecos:** una ficha con pegamento arrastra a sus vecinas como un solo grupo, y un hueco bloquea la casilla.
+- **Inclinación:** `tilt` mueve todas las fichas hacia arriba, abajo, izquierda o derecha, respetando los grupos pegados.
+- **Estado:** `isGoald` dice si se llegó a la configuración final y `actualArrangement` devuelve el tablero actual como matriz.
 
----
+## Tecnologías
 
-## 🧠 Índice
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![BlueJ](https://img.shields.io/badge/BlueJ-2C5B9E?style=flat-square)
 
-* 📌 [Nombre del Proyecto](#-tilting-tiles)
-* 🚀 [Características](#-características)
-* ⚙️ [Tecnologías](#️-tecnologías)
-* 📦 [Instalación](#-instalación-y-requisitos)
-* ▶️ [Uso](#️-uso)
-* 🧪 [Pruebas](#-pruebas)
-* 📁 [Estructura del Proyecto](#-estructura-del-proyecto)
-* 📌 [TODOs / Funcionalidades Futuras](#-todos--funcionalidades-futuras)
-* 👥 [Autores](#-autores)
-* 📄 [Licencia](#-licencia)
-
----
-
-## 🚀 Características
-
-* ✅ Simulación visual de inclinación de fichas en cuatro direcciones
-* ✅ Soporte para fichas pegadas y restricciones de movimiento
-* ✅ Estados dinámicos del tablero y evolución paso a paso
-* ✅ Proyecto educativo con propósito práctico y modular
-* ✅ Compatible con BlueJ, Eclipse o cualquier IDE Java
-
----
-
-## ⚙️ Tecnologías
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-
-* Lenguaje(s): `Java`
-* Herramientas: `BlueJ`, `Java AWT`, `Swing`
-* Dependencias: solo la biblioteca estándar de Java
-
----
-
-## 📦 Instalación y Requisitos
-
-### Clonar el repositorio
-
-```bash
-git clone https://github.com/JuanGuayazanC/TILTING-TILES-POOB.git
-```
-
-### Requisitos
-
-* Java 8 o superior
-* BlueJ (recomendado)
-
----
-
-## ▶️ Uso
-
-Abre la carpeta `src/` como proyecto en BlueJ, compila y crea un objeto `Puzzle` desde el banco de objetos:
-
-```java
-Puzzle puzzle = new Puzzle(4, 4);   // alto y ancho del tablero
-puzzle.addTile(1, 1, "red");
-puzzle.tilt('d');                   // inclina el tablero
-```
-
-Para compilar desde la consola:
-
-```bash
-javac -encoding utf-8 -d bin src/*.java
-```
-
-> [!NOTE]
-> El proyecto no tiene una clase con `main`: se usa de forma interactiva desde BlueJ.
-
----
-
-## 🧪 Pruebas
-
-El repositorio no incluye pruebas unitarias.
-
----
-
-## 📁 Estructura del Proyecto
+## Estructura del proyecto
 
 ```
 TILTING-TILES-POOB/
 ├── src/
-│   ├── Canvas.java
-│   ├── Puzzle.java
-│   ├── Rectangle.java
-│   ├── Tile.java
-│   └── package.bluej
-├── README.md
+│   ├── Puzzle.java      ← tablero, configuraciones, pegamento, huecos e inclinación
+│   ├── Tile.java        ← ficha de color
+│   ├── Rectangle.java   ← figura del proyecto shapes
+│   ├── Canvas.java      ← lienzo del proyecto shapes
+│   └── package.bluej    ← proyecto de BlueJ
 └── LICENSE
 ```
 
----
+## Requisitos
 
-## 📌 TODOs / Funcionalidades Futuras
+- Java 8 o superior.
+- [BlueJ](https://www.bluej.org/) para usarlo de forma interactiva.
 
-* [ ] Implementar GUI con JavaFX o Swing
-* [ ] Añadir diferentes tipos de fichas (bloques, obstáculos, bonos)
-* [ ] Cargar tableros desde archivos externos
-* [ ] Modo competitivo y modo sandbox
+## Ejecución
 
----
+```bash
+git clone https://github.com/JuanGuayazanC/TILTING-TILES-POOB.git
+cd TILTING-TILES-POOB
+javac -encoding utf-8 -d bin src/*.java
+```
 
-## 📊 Estadísticas del Repositorio
+El proyecto no tiene una clase con `main`: se abre la carpeta `src/` en BlueJ y se crea un `Puzzle` desde el banco de objetos.
 
-![Lenguaje principal](https://img.shields.io/github/languages/top/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
-![Tamaño del repositorio](https://img.shields.io/github/repo-size/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
-![Stars](https://img.shields.io/github/stars/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
-![Forks](https://img.shields.io/github/forks/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
-![Issues abiertas](https://img.shields.io/github/issues/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square)
+## Cómo se usa
 
----
+```java
+Puzzle puzzle = new Puzzle(4, 4);   // alto y ancho del tablero
+puzzle.addTile(1, 1, "red");
+puzzle.addGlue(1, 1);
+puzzle.tilt('d');                   // u, d, l o r
+puzzle.isGoald();
+```
 
-## 📄 Licencia
+## Pruebas
 
-Este proyecto está licenciado bajo propósitos académicos y educativos. Puedes consultar el archivo [LICENSE](./LICENSE) para más información.
+El repositorio no incluye pruebas unitarias.
 
----
+## Estado y limitaciones conocidas
+
+- `tild` y `exchange` quedaron sin implementar.
+- No tiene interfaz gráfica propia: se usa desde BlueJ con el lienzo del proyecto `shapes`.
+
+## Autores
+
+SANTIAGO ROCHA DURÁN y MARÍA IRMA DÍAZ ROZO  
+* [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
+* LINA JANETH SANCHEZ FORERO
+
+Programación Orientada a Objetos (POOB-2 LEC y POOB-201 LAB)  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
+Ingeniería de Sistemas e Ingeniería Estadística  
+Escuela Colombiana de Ingeniería Julio Garavito  
+2024-2  
+
+## Estadísticas del repositorio
+
+![Tamaño del código](https://img.shields.io/github/languages/code-size/JuanGuayazanC/TILTING-TILES-POOB?style=flat-square&label=tama%C3%B1o%20del%20c%C3%B3digo)
+
+## Licencia
+
+El código se distribuye bajo la licencia MIT. Ver [LICENSE](LICENSE).
